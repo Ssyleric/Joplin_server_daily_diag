@@ -215,7 +215,7 @@ L’utilisateur PostgreSQL `joplin` doit avoir les droits **SELECT** sur la tabl
 Le script utilise ton webhook :
 
 ```bash
-WEBHOOK="https://discord.com/api/webhooks/1234567890000000987654321/hsagsklzjkldhfgasouihfgdhfdousahFLDSAHFOUHFJNDAFOUADHFAOUSFHDOU"
+WEBHOOK="https://discord.com/api/webhooks/<WEBHOOK_ID>/<WEBHOOK_TOKEN>"
 ```
 
 > ⚠️ Si tu le changes, pense à adapter dans le script.
