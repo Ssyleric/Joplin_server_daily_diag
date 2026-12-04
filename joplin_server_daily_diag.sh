@@ -13,7 +13,7 @@ cat /home/scripts/joplin_server_daily_diag.sh
 ########################################
 
 # === CONFIG DISCORD ===
-WEBHOOK="https://discord.com/api/webhooks/1234567890000000987654321/hsagsklzjkldhfgasouihfgdhfdousahFLDSAHFOUHFJNDAFOUADHFAOUSFHDOU"
+WEBHOOK="<WEBHOOK_URL>"
 
 # Dossier de logs
 LOG_DIR="/var/log/server-daily-diag"
